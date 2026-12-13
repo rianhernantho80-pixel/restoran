@@ -1,0 +1,370 @@
+{
+ "duration": 113.162438,
+ "frames30": 3395,
+ "source": "silence-align (cost 2.94)",
+ "segments": [
+  [
+   0.0,
+   1.02671
+  ],
+  [
+   1.32168,
+   4.71088
+  ],
+  [
+   5.34719,
+   6.97608
+  ],
+  [
+   7.52973,
+   10.5169
+  ],
+  [
+   11.2271,
+   11.7333
+  ],
+  [
+   12.0679,
+   16.5154
+  ],
+  [
+   17.3587,
+   18.1363
+  ],
+  [
+   18.4575,
+   20.6792
+  ],
+  [
+   20.8987,
+   23.9285
+  ],
+  [
+   24.695,
+   25.9812
+  ],
+  [
+   26.3425,
+   28.2186
+  ],
+  [
+   28.3406,
+   29.044
+  ],
+  [
+   29.8346,
+   30.6731
+  ],
+  [
+   31.0434,
+   33.9964
+  ],
+  [
+   34.5812,
+   35.7807
+  ],
+  [
+   36.1129,
+   37.6454
+  ],
+  [
+   37.7668,
+   39.4414
+  ],
+  [
+   40.0526,
+   41.89
+  ],
+  [
+   42.8295,
+   44.2288
+  ],
+  [
+   44.5025,
+   46.6119
+  ],
+  [
+   47.115,
+   48.7172
+  ],
+  [
+   49.0423,
+   50.8583
+  ],
+  [
+   51.6319,
+   53.2034
+  ],
+  [
+   53.6237,
+   55.5669
+  ],
+  [
+   55.8072,
+   58.9956
+  ],
+  [
+   59.7114,
+   60.3234
+  ],
+  [
+   60.6877,
+   64.0524
+  ],
+  [
+   64.6777,
+   68.0564
+  ],
+  [
+   68.8485,
+   69.8537
+  ],
+  [
+   69.9757,
+   70.9131
+  ],
+  [
+   71.5283,
+   75.2866
+  ],
+  [
+   76.0357,
+   77.5425
+  ],
+  [
+   78.092,
+   81.6942
+  ],
+  [
+   82.2776,
+   86.7316
+  ],
+  [
+   86.9991,
+   89.3168
+  ],
+  [
+   90.1943,
+   90.8838
+  ],
+  [
+   91.2007,
+   92.3247
+  ],
+  [
+   92.6407,
+   97.4043
+  ],
+  [
+   97.9663,
+   103.149
+  ],
+  [
+   103.956,
+   105.764
+  ],
+  [
+   106.346,
+   107.234
+  ],
+  [
+   107.438,
+   110.005
+  ],
+  [
+   110.49,
+   112.127
+  ],
+  [
+   112.248,
+   112.997
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Setiap pagi,",
+   "s": 0.0,
+   "e": 1.027
+  },
+  {
+   "text": "seorang pengemis tua selalu datang ke sebuah restoran mewah.",
+   "s": 1.322,
+   "e": 4.711
+  },
+  {
+   "text": "Ia tidak pernah meminta uang.",
+   "s": 5.347,
+   "e": 6.976
+  },
+  {
+   "text": "Ia hanya meminta segelas air dan sepotong roti.",
+   "s": 7.53,
+   "e": 10.517
+  },
+  {
+   "text": "Namun,",
+   "s": 11.227,
+   "e": 11.733
+  },
+  {
+   "text": "pemilik restoran selalu mengusirnya karena dianggap merusak pemandangan pelanggan.",
+   "s": 12.068,
+   "e": 16.515
+  },
+  {
+   "text": "Suatu hari,",
+   "s": 17.359,
+   "e": 18.136
+  },
+  {
+   "text": "seorang pelayan muda merasa kasihan dan diam-diam memberikan makanan kepada pengemis tersebut.",
+   "s": 18.457,
+   "e": 23.928
+  },
+  {
+   "text": "Melihat kejadian itu,",
+   "s": 24.695,
+   "e": 25.981
+  },
+  {
+   "text": "pemilik restoran langsung memecat pelayan tersebut.",
+   "s": 26.343,
+   "e": 29.044
+  },
+  {
+   "text": "Sebelum pergi,",
+   "s": 29.835,
+   "e": 30.673
+  },
+  {
+   "text": "pengemis tua itu berkata kepada sang pemilik restoran,",
+   "s": 31.043,
+   "e": 33.996
+  },
+  {
+   "text": "\"Suatu hari nanti,",
+   "s": 34.581,
+   "e": 35.781
+  },
+  {
+   "text": "kamu akan mengerti mengapa aku selalu datang ke sini.\"",
+   "s": 36.113,
+   "e": 39.441
+  },
+  {
+   "text": "Pemilik restoran hanya tertawa.",
+   "s": 40.053,
+   "e": 41.89
+  },
+  {
+   "text": "Beberapa minggu kemudian,",
+   "s": 42.83,
+   "e": 44.229
+  },
+  {
+   "text": "restoran itu mengalami kebangkrutan.",
+   "s": 44.502,
+   "e": 46.612
+  },
+  {
+   "text": "Semua hartanya disita,",
+   "s": 47.115,
+   "e": 48.717
+  },
+  {
+   "text": "bahkan rumahnya harus dijual.",
+   "s": 49.042,
+   "e": 50.858
+  },
+  {
+   "text": "Dalam keadaan putus asa,",
+   "s": 51.632,
+   "e": 53.203
+  },
+  {
+   "text": "ia berjalan menyusuri jalanan hingga akhirnya berhenti di depan sebuah restoran kecil.",
+   "s": 53.624,
+   "e": 58.996
+  },
+  {
+   "text": "Di sana,",
+   "s": 59.711,
+   "e": 60.323
+  },
+  {
+   "text": "ia melihat seorang pria tua sedang duduk menikmati makanan.",
+   "s": 60.688,
+   "e": 64.052
+  },
+  {
+   "text": "Pria itu adalah pengemis yang dulu selalu ia usir.",
+   "s": 64.678,
+   "e": 68.056
+  },
+  {
+   "text": "Pemilik restoran mendekat dan bertanya,",
+   "s": 68.849,
+   "e": 70.913
+  },
+  {
+   "text": "\"Mengapa kamu tidak pernah memberitahuku bahwa kamu sebenarnya kaya?\"",
+   "s": 71.528,
+   "e": 75.287
+  },
+  {
+   "text": "Pria tua itu tersenyum.",
+   "s": 76.036,
+   "e": 77.543
+  },
+  {
+   "text": "\"Aku bukan ingin menguji apakah kamu mau memberiku makanan.",
+   "s": 78.092,
+   "e": 81.694
+  },
+  {
+   "text": "Aku hanya ingin tahu apakah orang yang dulu pernah kuberi kesempatan bisa memperlakukan orang lain dengan baik.\"",
+   "s": 82.278,
+   "e": 89.317
+  },
+  {
+   "text": "Ternyata,",
+   "s": 90.194,
+   "e": 90.884
+  },
+  {
+   "text": "puluhan tahun lalu,",
+   "s": 91.201,
+   "e": 92.325
+  },
+  {
+   "text": "pria tua itu adalah orang yang membiayai seluruh pembangunan restoran miliknya.",
+   "s": 92.641,
+   "e": 97.404
+  },
+  {
+   "text": "Dan restoran itu sebenarnya dibangun menggunakan uang pinjaman tanpa bunga darinya.",
+   "s": 97.966,
+   "e": 103.149
+  },
+  {
+   "text": "Pria tua itu kemudian berkata,",
+   "s": 103.956,
+   "e": 105.764
+  },
+  {
+   "text": "\"Sayangnya,",
+   "s": 106.346,
+   "e": 107.234
+  },
+  {
+   "text": "kamu berhasil membangun restoran yang mewah,",
+   "s": 107.438,
+   "e": 110.005
+  },
+  {
+   "text": "tetapi gagal membangun hati yang baik.\"",
+   "s": 110.49,
+   "e": 112.997
+  }
+ ]
+}

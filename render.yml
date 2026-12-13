@@ -1,0 +1,50 @@
+name: Render video kartun
+on:
+  workflow_dispatch:
+env:
+  TOTAL: "3395"        # jumlah frame (113.16 dtk x 30 fps)
+  CHUNK: "285"         # frame per job
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        run: |
+          python3 - << 'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          T, C = int(os.environ["TOTAL"]), int(os.environ["CHUNK"])
+          r = [f"{a}-{min(a+C-1, T-1)}" for a in range(0, T, C)]
+          print("matrix=" + json.dumps({"range": r}))
+          PY
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i playwright && npx playwright install --with-deps chromium
+      - run: RESUME=1 node render.mjs frames "${{ matrix.range }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.range }}
+          path: frames/
+          retention-days: 2
+  finish:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: frames_parts, pattern: "frames-*", merge-multiple: true }
+      - run: mkdir -p frames && mv frames_parts/* frames/
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && pip install numpy pillow
+      - run: python3 audio.py && python3 mix.py voice.mp3 music.wav sfx.wav
+      - run: bash finish.sh "Pengemis dan Restoran Mewah"
+      - uses: actions/upload-artifact@v4
+        with: { name: video-final, path: out/*.mp4 }
